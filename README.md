@@ -48,7 +48,17 @@ Scripts **PowerShell**, administration **Active Directory**, traitement de ticke
 | [**ProjetPHP**](https://github.com/Walid1506/ProjetPHP) | Application GSB (laboratoire pharmaceutique) : architecture MVC qui consomme sa propre API REST, projet d'équipe | PHP 8 · PDO · MySQL · Bootstrap |
 | [**SAE15**](https://github.com/Walid1506/SAE15) | Collecte et analyse statistique de l'occupation des parkings de Montpellier (open data) | Python · XML |
 
-📁 Dossiers de conception et rapports du BTS : [Projets-SIO](https://github.com/Walid1506/Projets-SIO)
+## 🎓 Autres projets du BTS SIO
+
+| Projet | Description | Stack |
+|---|---|---|
+| [**App-Android-RDV**](https://github.com/Walid1506/App-Android-RDV) | Application Android de prise de rendez-vous pour médecins | Android Studio · Java |
+| [**App-CSharp-Labo**](https://github.com/Walid1506/App-CSharp-Labo) | Application C# de gestion du personnel d'un laboratoire (en binôme) | C# · .NET · Windows Forms |
+| [**Site-Bar**](https://github.com/Walid1506/Site-Bar) | Site vitrine d'un bar à thème, projet fil rouge (HTML → CSS → Bootstrap → JS → PHP → SEO) | HTML · CSS · Bootstrap · JS · PHP |
+| [**Projet-GLPI**](https://github.com/Walid1506/Projet-GLPI) | Installation de GLPI et gestion de tickets (stage Mairie de Mamoudzou) | GLPI · PowerShell · Active Directory |
+| [**Fresh-Kicks**](https://github.com/Walid1506/Fresh-Kicks) | Projet web Fresh Kicks | Web |
+
+📄 Rapports de stage et veille technologique : [Projets-SIO](https://github.com/Walid1506/Projets-SIO)
 
 ## 🌍 Langues
 
