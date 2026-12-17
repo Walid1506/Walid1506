@@ -1,6 +1,6 @@
 # Bonjour, je suis Walid ALI 👋
 
-🎓 **Étudiant en Mastère Développeur Fullstack à Ynov Lyon** — à la recherche d'une **alternance en développement web** (rythme 2 semaines entreprise / 1 semaine école).
+🎓 **Étudiant en Mastère Développeur Fullstack à Ynov Lyon**  à la recherche d'une **alternance en développement web** (rythme 2 semaines entreprise / 1 semaine école).
 
 Je mène des projets web de bout en bout, de la conception à la mise en production : interface, API, base de données, conteneurisation et intégration continue.
 
@@ -17,10 +17,10 @@ Je mène des projets web de bout en bout, de la conception à la mise en product
 
 ## 💼 Expériences
 
-**Stage · L'Allée des Embrumes — Développeur web fullstack** · Juillet – Août 2026 (5 semaines)
+**Stage · L'Allée des Embrumes - Développeur web fullstack** · Juillet – Août 2026 (5 semaines)
 Site applicatif Nuxt 4 / TypeScript, base **Supabase** sécurisée par RLS, réservation en ligne, espace membres, messagerie, e-mails et newsletter automatisés (Resend, Brevo), déploiement continu sur Vercel.
 
-**Stage · VNP-WEB — Développeur web** · Janvier 2025 et Avril – Juin 2026 (6 semaines)
+**Stage · VNP-WEB - Développeur web** · Janvier 2025 et Avril – Juin 2026 (6 semaines)
 Création du site de l'agence en **Nuxt / Vue**, intégration d'articles WordPress, traduction EN → FR, optimisation SEO.
 
 **Stage · Mairie de Mamoudzou — Services informatiques** · Mai – Juin 2024 (6 semaines)
